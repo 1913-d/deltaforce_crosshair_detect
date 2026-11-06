@@ -1,0 +1,7 @@
+path: D:/Users/wd66/Desktop/deltaforceai/okp_ap_ds_v1
+train: images/train
+val: images/val
+
+names:
+  0: okp
+  1: ap
