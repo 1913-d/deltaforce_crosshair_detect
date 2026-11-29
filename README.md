@@ -23,6 +23,7 @@
 | 路径 | 内容 |
 |---|---|
 | `models/crosshair_okp_ap_96.onnx` | 模型（YOLO26n，96×96） |
+| `models/crosshair_okp_ap_96_fp16.onnx` | fp16 权重版（体积更小；输入/输出仍为 float32，适合 DirectML） |
 | `dataset/` | 训练/验证集（YOLO 格式，类别 id 同上，含 `okp_ap.yaml`） |
 | `assets/example_okp.png`、`assets/example_ap.png` | 验证集上的检测示例 |
 
